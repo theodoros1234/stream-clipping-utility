@@ -6,7 +6,7 @@ from twitchintegration import twitchIntegration
 from mainwindow import MainWindow
 from keyboardsource import keyboardSource
 from urloutput import urlOutput
-from PySide2.QtWidgets import QApplication
+from PySide6.QtWidgets import QApplication
 
 # Starts all sources
 def start():
@@ -18,7 +18,8 @@ def start():
 def stop(blocking=False):
   keyboard.stop()
   twitch.busy.acquire()
-  url_out.stop()
+  if config.values['clips-enabled']:
+    url_out.stop()
   twitch.busy.release()
 
 
