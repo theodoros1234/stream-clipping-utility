@@ -6,7 +6,7 @@ from twitchintegration import twitchIntegration
 from mainwindow import MainWindow
 from keyboardsource import keyboardSource
 from urloutput import urlOutput
-from PySide2.QtWidgets import QApplication
+from PySide6.QtWidgets import QApplication
 
 # Starts all sources
 def start():
@@ -91,4 +91,4 @@ if __name__ == "__main__":
   else:
     window.show()
   threading.Thread(target=twitch.checkStatus,daemon=True).start()
-  sys.exit(app.exec_())
+  sys.exit(app.exec())

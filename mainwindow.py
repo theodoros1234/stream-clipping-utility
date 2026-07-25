@@ -1,5 +1,5 @@
-from PySide2.QtWidgets import QApplication, QWidget, QHBoxLayout, QVBoxLayout, QFormLayout, QLabel, QPushButton, QKeySequenceEdit, QSpinBox, QCheckBox, QSystemTrayIcon, QMenu, QErrorMessage, QLineEdit, QFileDialog, QTextEdit
-from PySide2.QtGui import QKeySequence, QTextOption, QIcon, QBrush, Qt
+from PySide6.QtWidgets import QApplication, QWidget, QHBoxLayout, QVBoxLayout, QFormLayout, QLabel, QPushButton, QKeySequenceEdit, QSpinBox, QCheckBox, QSystemTrayIcon, QMenu, QErrorMessage, QLineEdit, QFileDialog, QTextEdit
+from PySide6.QtGui import QKeySequence, QTextOption, QIcon, QBrush, Qt
 from queue import Queue
 import random, time, threading, io, multiprocessing, logging, webbrowser, os
 

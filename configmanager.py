@@ -1,5 +1,5 @@
 import os, logging, time, webbrowser
-from PySide2.QtGui import QKeySequence
+from PySide6.QtGui import QKeySequence
 
 default_client_id = "2ya1fhz3io1xhy9ao03ull3k8wwqff"
 apr1link = "https://www.youtube.com/watch?v=dQw4w9WgXcQ"
